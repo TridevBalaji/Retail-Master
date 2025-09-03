@@ -62,8 +62,8 @@ The application is fully deployed and functional on Vercel with all features wor
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd Retail-Flash-master
+   git clone https://github.com/Rivalcoder/NeuralPulse.git
+   cd NeuralPulse
    ```
 
 2. **Install dependencies**
@@ -331,5 +331,7 @@ For support and questions:
 ---
 
 **Built with ❤️ using Next.js, MongoDB, and Google Gemini AI**
+
+**Build In Code Cubicle 4.0 Hackathon👩‍💻**
 
 **Live Demo:** [https://retail-copilot.vercel.app/](https://retail-copilot.vercel.app/)
